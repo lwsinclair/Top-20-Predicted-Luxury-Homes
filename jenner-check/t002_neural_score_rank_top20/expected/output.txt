@@ -1,0 +1,13 @@
+                                  Candidate properties ranked by predicted sale price                                   
+                                       (b_Sale_Price = rank bucket; 1 = priciest)                                       
+
+  Obs  house  Predicted: Sale_Price  b_Sale_Price
+    1  H001                $327,210             1
+    2  H003                $409,878             1
+    3  H008                $394,781             1
+    4  H006                $285,892             2
+    5  H007                $200,434             6
+    6  H004                $182,158             7
+    7  H002                $117,949            18
+    8  H005                 $85,908            20
+

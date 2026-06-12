@@ -1,0 +1,19 @@
+                              Variable roles after applying the StatExplore selection rule                              
+
+                                                   The FREQ Procedure
+
+ROLE     Frequency    Percent
+------------------------------
+INPUT            8    100.00
+                                              Per-variable role assignment                                              
+
+  Obs                      NAME   ROLE
+    1  ABOVE_GROUND_LIVING_AREA  INPUT
+    2  LOT_AREA                  INPUT
+    3  GARAGE_AREA               INPUT
+    4  OVERALL_QUALITY           INPUT
+    5  YEAR_BUILT                INPUT
+    6  FIREPLACES                INPUT
+    7  HEATING_QC                INPUT
+    8  TOTAL_BSMT_SQR_FT         INPUT
+

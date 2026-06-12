@@ -1,0 +1,30 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA candidates
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote candidates (8 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scored
+
+
+NOTE: Read 8 rows from candidates.
+NOTE: Wrote scored (8 rows, 44 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=scored
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 8 rows from scored.
+NOTE: Wrote ranked (8 rows, 44 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=ranked
+
+NOTE: PROC PRINT completed: 8 observations printed, 3 variables

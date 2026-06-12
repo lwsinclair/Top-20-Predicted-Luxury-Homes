@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_reg_score_sale_price",
+  "source_file": "Reg/EMPUBLISHSCORE.sas",
+  "source_blob_sha": "7c15123d7d4ca90c0503944171796d06b15dceea",
+  "source_commit": "37432f31d104a8e0f7209e60e76fd888d6c4d3fc",
+  "tier": "real_data",
+  "notes": "EM 15.1 exported regression score code, embedded verbatim and run over an 8-row candidate-property table (Ames-style house features) that stands in for the broker list. autoexec stubs %DMNORMIP (EM input-prep left-trim) and the one '*** Predicted Value;' comment that immediately follows the REGDR1: label was changed to a /* */ block comment; model coefficients and scoring logic are unchanged. Produces P_Sale_Price per candidate."
+}

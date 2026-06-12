@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-06-12T19:59:08Z",
+  "_captured_run_id": "r_019ebd6a58f07303b38b0c4a44426e91",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 12 rows from DATALINES.",
+    "NOTE: Wrote roles (8 rows"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "output_contains": [
+    "Variable roles after applying the StatExplore selection rule",
+    "Per-variable role assignment",
+    "ABOVE_GROUND_LIVING_AREA"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

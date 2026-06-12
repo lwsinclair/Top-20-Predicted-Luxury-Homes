@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T19:58:05Z",
+  "_captured_run_id": "r_019ebd695f387e7187d7c9b01b0f4bcc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 8 rows from DATALINES.",
+    "NOTE: Wrote scored (8 rows",
+    "NOTE: Wrote ranked (8 rows"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "output_contains": [
+    "Candidate properties ranked by predicted sale price",
+    "Predicted: Sale_Price",
+    "b_Sale_Price"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

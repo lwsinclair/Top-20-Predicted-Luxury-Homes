@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_neural_score_rank_top20",
+  "source_file": "Score/OPTIMIZEDCODE.sas",
+  "source_blob_sha": "96f7e1e9084d572b30551adb9a74288e3ede2b36",
+  "source_commit": "37432f31d104a8e0f7209e60e76fd888d6c4d3fc",
+  "tier": "real_data",
+  "notes": "EM 15.1 exported neural-network score code (the project's winning model: 4-node tanh hidden layer -> P_Sale_Price -> b_Sale_Price rank bucket), embedded verbatim and run over an 8-row candidate-property table that stands in for the 100-property broker list. autoexec stubs %DMNORMIP (EM input-prep left-trim). No statement-label edits were needed for this file. Network weights, standardization constants, and binning thresholds are unchanged."
+}

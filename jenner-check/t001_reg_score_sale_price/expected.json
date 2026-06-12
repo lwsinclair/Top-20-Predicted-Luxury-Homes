@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T19:55:59Z",
+  "_captured_run_id": "r_019ebd674dfd74a1bdae8d537bf0d265",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 8 rows from DATALINES.",
+    "NOTE: Wrote scored (8 rows",
+    "NOTE: PROC PRINT completed: 8 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "output_contains": ["Predicted Sale Price (regression score code)", "Predicted: Sale_Price"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

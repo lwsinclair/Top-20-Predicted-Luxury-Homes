@@ -1,0 +1,21 @@
+                                      Predicted Sale Price (regression score code)                                      
+
+  Obs  house  Predicted: Sale_Price  Warnings
+    1  H001                $305,175
+    2  H002                $124,699
+    3  H003                $529,742
+    4  H004                $177,840
+    5  H005                 $83,987
+    6  H006                $258,515
+    7  H007                $210,826
+    8  H008                $398,171
+
+                                     Score distribution across candidate properties                                     
+
+                                                  The MEANS Procedure
+
+ Variable                     N           Mean     Minimum     Maximum
+ ---------------------------------------------------------------------
+ Predicted: Sale_Price        8         261119       83987      529742
+ ---------------------------------------------------------------------
+

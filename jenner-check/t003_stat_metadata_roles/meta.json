@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_stat_metadata_roles",
+  "source_file": "Stat/CDELTA_TRAIN.sas",
+  "source_blob_sha": "456481ae142daba919dc28c05ad88a61faa5c5c1",
+  "source_commit": "37432f31d104a8e0f7209e60e76fd888d6c4d3fc",
+  "tier": "real_data",
+  "notes": "EM 15.1 StatExplore node variable-role snippet (Stat/CDELTA_TRAIN.sas), embedded verbatim inside a DATA step over a 12-row mock variable-metadata table standing in for the table EM passes. Exercises upcase(NAME) in(<29-name list>), ROLE reassignment, and else delete. 12 rows in, 8 retained as INPUT. ROLE/NAME columns and the keep-list are unchanged."
+}
